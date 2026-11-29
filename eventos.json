@@ -1,33 +1,7 @@
 {
  "fuente": "https://agenda.lpz.ucb.edu.bo/",
- "actualizado": "2026-11-28 20:21",
+ "actualizado": "2026-11-29 04:30",
  "eventos": [
-  {
-   "id": "ag256",
-   "titulo": "Ceremonia de Graduación - Noviembre 2026: Primera Parte",
-   "tipo": "Institucional",
-   "bloque": "A",
-   "piso": 0,
-   "lugar": "Bloque “A”, Coliseo Multifuncional de la Universidad",
-   "fecha": "2026-11-28",
-   "hasta": "2026-11-28",
-   "hora": "08:00",
-   "organizador": "Gabinete de Comunicación",
-   "postergado": false
-  },
-  {
-   "id": "ag257",
-   "titulo": "Ceremonia de Graduación - Noviembre 2026: Segunda Parte",
-   "tipo": "Institucional",
-   "bloque": "A",
-   "piso": 0,
-   "lugar": "Bloque “A”, Coliseo Multifuncional de la Universidad",
-   "fecha": "2026-11-28",
-   "hasta": "2026-11-28",
-   "hora": "12:30",
-   "organizador": "Gabinete de Comunicación",
-   "postergado": false
-  },
   {
    "id": "ag259",
    "titulo": "IND Lab: Feria de Proyectos de Ingeniería Industrial",
