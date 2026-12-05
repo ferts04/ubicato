@@ -1,59 +1,7 @@
 {
  "fuente": "https://agenda.lpz.ucb.edu.bo/",
- "actualizado": "2026-12-04 19:05",
+ "actualizado": "2026-12-05 00:13",
  "eventos": [
-  {
-   "id": "ag263",
-   "titulo": "Rally UCB",
-   "tipo": "Sociales",
-   "bloque": null,
-   "piso": 0,
-   "lugar": "Campus Central.",
-   "fecha": "2026-12-04",
-   "hasta": "2026-12-04",
-   "hora": "09:00",
-   "organizador": "Pastoral de Sede ",
-   "postergado": false
-  },
-  {
-   "id": "ag266",
-   "titulo": "Conferencia Magistral: Detección y Prevención de Redacción Académica Generada por la inteligencia Artificial",
-   "tipo": "Formativo",
-   "bloque": "D",
-   "piso": 2,
-   "lugar": "Bloque “D”, 2do. piso, Auditorio 2",
-   "fecha": "2026-12-04",
-   "hasta": "2026-12-04",
-   "hora": "10:00",
-   "organizador": "Carrera de Comunicación Social ",
-   "postergado": false
-  },
-  {
-   "id": "ag265",
-   "titulo": "Presentación del libro: Parroquias dirigidas por laicos",
-   "tipo": "Academico",
-   "bloque": "D",
-   "piso": 5,
-   "lugar": "Bloque “D”, 5to. piso, Paraninfo U.C.B.",
-   "fecha": "2026-12-04",
-   "hasta": "2026-12-04",
-   "hora": "16:00",
-   "organizador": "Rectorado Nacional ",
-   "postergado": false
-  },
-  {
-   "id": "ag260",
-   "titulo": "30 Aniversario de la Carrera de Ingeniería Industrial",
-   "tipo": "Institucional",
-   "bloque": "AGORA",
-   "piso": 0,
-   "lugar": "Espacio Ágora",
-   "fecha": "2026-12-04",
-   "hasta": "2026-12-04",
-   "hora": "18:00",
-   "organizador": "Carrera de Ingeniería Industrial",
-   "postergado": false
-  },
   {
    "id": "ag268",
    "titulo": "18° Aniversario del Instituto de Investigaciones en Ciencias del Comportamiento",
