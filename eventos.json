@@ -1,20 +1,7 @@
 {
  "fuente": "https://agenda.lpz.ucb.edu.bo/",
- "actualizado": "2026-12-09 12:16",
+ "actualizado": "2026-12-10 02:42",
  "eventos": [
-  {
-   "id": "ag268",
-   "titulo": "18° Aniversario del Instituto de Investigaciones en Ciencias del Comportamiento",
-   "tipo": "Institucional",
-   "bloque": "D",
-   "piso": 5,
-   "lugar": "Bloque “D”, 5to. piso, Paraninfo U.C.B.",
-   "fecha": "2026-12-09",
-   "hasta": "2026-12-09",
-   "hora": "17:30",
-   "organizador": "Instituto de Investigaciones en Ciencias del Comportamiento\n",
-   "postergado": false
-  },
   {
    "id": "ag269",
    "titulo": "Warm Up de Ingeniería",
