@@ -1,20 +1,7 @@
 {
  "fuente": "https://agenda.lpz.ucb.edu.bo/",
- "actualizado": "2026-12-16 20:50",
+ "actualizado": "2026-12-17 03:00",
  "eventos": [
-  {
-   "id": "ag274",
-   "titulo": "Concierto. Escenas Infantiles Latinoamericanas para Piano",
-   "tipo": "Cultural",
-   "bloque": "I",
-   "piso": 3,
-   "lugar": "Bloque “I”, 3er. piso, Sala VIP de la Biblioteca Central.",
-   "fecha": "2026-12-16",
-   "hasta": "2026-12-16",
-   "hora": "19:00",
-   "organizador": "Departamento de Cultura y Arte",
-   "postergado": false
-  },
   {
    "id": "ag270",
    "titulo": "Santa Misa de Navidad y Almuerzo de Fin de Año",
