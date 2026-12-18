@@ -1,45 +1,5 @@
 {
  "fuente": "https://agenda.lpz.ucb.edu.bo/",
- "actualizado": "2026-12-17 22:01",
- "eventos": [
-  {
-   "id": "ag270",
-   "titulo": "Santa Misa de Navidad y Almuerzo de Fin de Año",
-   "tipo": "Sociales",
-   "bloque": "D",
-   "piso": 5,
-   "lugar": "Bloque “D”, 5to. piso, Capilla “San Pablo” y Bloque “A”, Coliseo Multifuncional de la Universidad.",
-   "fecha": "2026-12-17",
-   "hasta": "2026-12-17",
-   "hora": "10:00",
-   "organizador": "Gabinete de Comunicación",
-   "postergado": false
-  },
-  {
-   "id": "ag273",
-   "titulo": "Presentación del Libro \"Historias U.C.B.\" y Devalación de Busto de Mons. Genaro María Prata Vuolo",
-   "tipo": "Institucional",
-   "bloque": null,
-   "piso": 0,
-   "lugar": "Calle 5 de Obrajes, N° 458 (Entre la Av. 14 de Septiembre y Av. Hernando Siles, Rectorado Nacional).",
-   "fecha": "2026-12-17",
-   "hasta": "2026-12-17",
-   "hora": "15:30",
-   "organizador": "Rectorado Nacional ",
-   "postergado": false
-  },
-  {
-   "id": "ag272",
-   "titulo": "Imposición de la Medalla “San Pablo” – Cierre 60° Aniversario U.C.B.",
-   "tipo": "Institucional",
-   "bloque": "D",
-   "piso": 5,
-   "lugar": "Bloque “D”, 5to. piso, Paraninfo U.C.B.",
-   "fecha": "2026-12-17",
-   "hasta": "2026-12-17",
-   "hora": "18:00",
-   "organizador": "Rectorado Nacional ",
-   "postergado": false
-  }
- ]
+ "actualizado": "2026-12-18 03:57",
+ "eventos": []
 }
